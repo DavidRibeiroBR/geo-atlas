@@ -1,0 +1,8 @@
+{
+  "sha256": "1f07aa42c3d54c935870cde2fae20cde2a5276b81e4c64e09cc57f70d3432015",
+  "nomeAposDesfazer": "Cópia",
+  "nomeAposRefazer": "Cópia",
+  "antes": "rgb(255, 0, 0)",
+  "depois": "rgb(255, 0, 0)",
+  "resultado": "PASSOU"
+}

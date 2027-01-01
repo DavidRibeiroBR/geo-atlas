@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+.vendor/
+dados/bruto/
+testes/tmp/
+*.log
+__pycache__/
+*.pyc
+.cache/
+*.part

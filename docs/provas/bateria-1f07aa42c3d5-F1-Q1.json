@@ -1,0 +1,61 @@
+{
+  "sha256": "1f07aa42c3d54c935870cde2fae20cde2a5276b81e4c64e09cc57f70d3432015",
+  "bytes": 7026420,
+  "data": "2026-12-28T00:37:23.454Z",
+  "navegadores": {
+    "Edge": "159.0.4402.78",
+    "Chrome": "159.0.8154.112"
+  },
+  "casos": [
+    {
+      "criterio": "F1",
+      "teste": "Edge offline por file://",
+      "prova": {
+        "escala": "500 km",
+        "ms": 1865
+      },
+      "resultado": "PASSOU"
+    },
+    {
+      "criterio": "Q1",
+      "teste": "Edge até resposta do zoom",
+      "prova": {
+        "ms": 1865,
+        "bytes": 7026420
+      },
+      "resultado": "PASSOU"
+    },
+    {
+      "criterio": "F1",
+      "teste": "Chrome offline por file://",
+      "prova": {
+        "escala": "500 km",
+        "ms": 1161
+      },
+      "resultado": "PASSOU"
+    },
+    {
+      "criterio": "Q1",
+      "teste": "Chrome até resposta do zoom",
+      "prova": {
+        "ms": 1161,
+        "bytes": 7026420
+      },
+      "resultado": "PASSOU"
+    },
+    {
+      "criterio": "F1",
+      "teste": "Sessão inteira sem erros nem rede",
+      "prova": true,
+      "resultado": "PASSOU"
+    }
+  ],
+  "erros": [],
+  "rede": [],
+  "alertas": [],
+  "mesmaVersao": true,
+  "resultados": {
+    "F1": "PASSOU",
+    "Q1": "PASSOU"
+  }
+}

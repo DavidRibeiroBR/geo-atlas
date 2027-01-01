@@ -1,0 +1,20 @@
+{
+  "sha256": "04881c52605d73352a00021ddc4af6beebe445b53b6faf4437ec977506a00189",
+  "bytes": 7009146,
+  "erros": [],
+  "rede": [],
+  "edge": "159.0.4402.78",
+  "offline": true,
+  "estados": "ligar e desligar alterou o desenho",
+  "capitais": "ligar e desligar alterou o desenho",
+  "brasilia": "Capital\nBrasília\nEstado\nDistrito Federal · DF\nCenso 2022\n2.817.381 hab.\nCódigo IBGE\n5300108\nSede\n-15.7795°, -47.9297°\nEditar estilo\nCentralizar\nFonte e licença",
+  "Sao Paulo": "Estado\nSão Paulo\nSigla\nSP\nRegião\nSudeste\nCapital\nSão Paulo\nCenso 2022\n44.411.238 hab.\nÁrea\n248.219,485 km²\nCódigo IBGE\n35\nEditar estilo\nCentralizar\nFonte e licença",
+  "pixelsPintados": 149028,
+  "pixelsReaberto": 149028,
+  "png": {
+    "bytes": 338339,
+    "largura": 2128,
+    "altura": 1588
+  },
+  "resultado": "PASSOU"
+}

@@ -1,0 +1,26 @@
+{
+  "hash": "04881c52605d73352a00021ddc4af6beebe445b53b6faf4437ec977506a00189",
+  "versao": "159.0.8154.112",
+  "bytes": 7009146,
+  "respostaMs": 978,
+  "sorteados": [
+    "D7 - tela de fontes",
+    "D1 - busca e ficha",
+    "D3 - exceção de censo"
+  ],
+  "D7 - tela de fontes": "2568 caracteres lidos",
+  "D1 - busca e ficha": "Estado\nMinas Gerais\nSigla\nMG\nRegião\nSudeste\nCapital\nBelo Horizonte\nCenso 2022\n20.539.989 hab.\nÁrea\n586.513,983 km²\nCódigo IBGE\n31\nEditar estilo\nCentralizar\nFonte e licença",
+  "D3 - exceção de censo": "Município\nBoa Esperança do Norte\nEstado\nMato Grosso · MT\nCódigo IBGE\n5101837\nSede\n-13.5067°, -55.1486°\n\nMunicípio novo, sem dado no Censo 2022. A malha consultada ainda não inclui seu contorno.\n\nEditar estilo\nCentralizar\nFonte e licença",
+  "F3 - BR": [
+    "BR-116Rodovia"
+  ],
+  "D4 - busca do Tietê": [
+    "Rio TietêRio"
+  ],
+  "F3 - nomes e acentos": [
+    "São PauloEstado · SP",
+    "São PauloCapital · SP"
+  ],
+  "erros": [],
+  "rede": []
+}

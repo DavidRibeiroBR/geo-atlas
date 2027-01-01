@@ -1,0 +1,26 @@
+{
+  "name": "geo-atlas",
+  "version": "1.0.0",
+  "description": "Mapa interativo do Brasil em HTML5/JS standalone com dados do IBGE, ANA (BHO 2013) e DNIT (SNV 202607A), importação CSV/GeoJSON, filtros demográficos e exportação PNG/SVG/JSON.",
+  "main": "dist/index.html",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:dados": "node scripts/dados.mjs",
+    "download": "node scripts/baixar.mjs",
+    "manifest": "node scripts/manifesto.mjs"
+  },
+  "keywords": [
+    "brasil",
+    "mapa",
+    "geografia",
+    "ibge",
+    "geojson",
+    "svg",
+    "offline-first"
+  ],
+  "author": "David Ribeiro",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,157 @@
+<header class="topo">
+  <div class="marca">
+    <button id="menu" aria-label="Mostrar ou ocultar camadas" title="Mostrar ou ocultar camadas" aria-controls="lateral">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+    </button>
+    <svg class="emblema" viewBox="0 0 40 40" aria-hidden="true">
+      <path d="M2 9 13 4v26L2 35Z" fill="var(--marca)"/>
+      <path d="m15 4 10 5v26l-10-5Z" fill="var(--dobra)"/>
+      <path d="M27 9 38 4v26l-11 5Z" fill="var(--marca)"/>
+      <path d="M1 25c6-3 6-12 12-10s4 9 10 9 8-11 16-11" fill="none" stroke="var(--papel)" stroke-width="2.2"/>
+    </svg>
+    <h1>Geo Atlas</h1>
+  </div>
+  <div class="pesquisa" role="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+    <input id="busca" type="search" autocomplete="off" spellcheck="false" placeholder="Buscar estado, cidade, rio ou BR" aria-label="Buscar estado, cidade, rio ou BR" aria-controls="resultados" aria-expanded="false" role="combobox" aria-autocomplete="list">
+    <div id="resultados" aria-label="Resultados da busca" role="group" hidden></div>
+  </div>
+  <div class="arquivos">
+    <button id="desfazer" title="Desfazer" aria-label="Desfazer" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 4-5 5 5 5M3 9h11a6 6 0 0 1 0 12h-3"/></svg>
+    </button>
+    <button id="refazer" title="Refazer" aria-label="Refazer" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 4 5 5-5 5m5-5H10a6 6 0 0 0 0 12h3"/></svg>
+    </button>
+    <span class="divisor"></span>
+    <button id="abrir" title="Abrir mapa" aria-label="Abrir mapa">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19V5q0-1 1-1h6l2 3h8q1 0 1 1v2M2 19l3-9h17l-3 9q-.4 1-1.5 1h-14Q2 20 2 19Z"/></svg>
+      <span>Abrir</span>
+    </button>
+    <button id="salvar" title="Salvar mapa" aria-label="Salvar mapa">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4q0-1 1-1h13l4 4v13q0 1-1 1H4q-1 0-1-1ZM8 3v6h8V3M8 21v-8h8v8"/></svg>
+      <span>Salvar</span>
+    </button>
+    <button id="exportar" class="primario" title="Exportar mapa" aria-label="Exportar mapa">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15v4q0 1.5 1.5 1.5h15Q21 20.5 21 19v-4M12 3v12m-5-5 5 5 5-5"/></svg>
+      <span>Exportar</span>
+    </button>
+  </div>
+</header>
+<div class="espaco">
+  <button id="cortina" title="Fechar menu" aria-label="Fechar menu" tabindex="-1" hidden></button>
+  <aside id="lateral" aria-labelledby="camadasTitulo">
+    <header>
+      <h2 id="camadasTitulo">Camadas e filtros</h2>
+      <button id="filtros" title="Filtros do mapa" aria-label="Filtros do mapa">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 4h19l-7.5 9v6l-4 2v-8Z"/></svg>
+      </button>
+    </header>
+    <div id="camadas"></div>
+    <button id="importar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15v4q0 1.5 1.5 1.5h15Q21 20.5 21 19v-4M12 15V3m-5 5 5-5 5 5"/></svg>
+      Importar dados
+    </button>
+    <section class="aparencia" aria-labelledby="temaTitulo">
+      <h3 id="temaTitulo">Tema do mapa</h3>
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+          <symbol id="previa" viewBox="0 0 64 44" preserveAspectRatio="xMidYMid slice">
+            <path fill="var(--mar)" d="M0 0h64v44H0Z"/>
+            <g stroke="var(--limite)" stroke-width=".95" stroke-linejoin="round">
+              <path fill="var(--norte)" d="M-1-1h40l-7 11 2 7-10 7-8-3-6 6-11-4Z"/>
+              <path fill="var(--leste)" d="M39-1h18l2 7-8 5-1 6-8 3-3 5-5-8-2-7Z"/>
+              <path fill="var(--centro)" d="m-1 23 11 4 6-6 8 3 1 9-10 12H-1Z"/>
+              <path fill="var(--sul)" d="m15 45 10-12-1-9 10-7 5 8-6 6-3 7-8 7Z"/>
+            </g>
+            <path fill="none" stroke="var(--rio)" stroke-width="1.5" d="M-1 8q8 8 17 4t10 4q3 7 10 10l2 1"/>
+          </symbol>
+        </defs>
+      </svg>
+      <div id="temas">
+        <button data-tema="claro"><svg aria-hidden="true"><use href="#previa"/></svg>Claro</button>
+        <button data-tema="escuro"><svg aria-hidden="true"><use href="#previa"/></svg>Escuro</button>
+        <button data-tema="papel"><svg aria-hidden="true"><use href="#previa"/></svg>Impressão</button>
+        <button data-tema="contraste"><svg aria-hidden="true"><use href="#previa"/></svg>Alto contraste</button>
+      </div>
+    </section>
+    <footer>
+      <button id="fontes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M11 11h1v5m-1 0h2M12 7.5v.25"/></svg>
+        Fontes e licenças
+      </button>
+    </footer>
+  </aside>
+  <main id="vista" aria-label="Mapa interativo do Brasil">
+    <canvas id="mapa" tabindex="0" aria-label="Mapa do Brasil. Use as setas para mover e as teclas de mais e menos para ajustar o zoom."></canvas>
+    <div class="ferramentas" role="group" aria-label="Ferramentas do mapa">
+      <button data-tool="navegar" title="Navegar e selecionar" aria-label="Navegar e selecionar" aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3 21 12l-8 1.6L9 21Z"/></svg>
+      </button>
+      <span class="divisor"></span>
+      <button data-tool="ponto" title="Marcar ponto" aria-label="Marcar ponto">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 10q0 4.5-7.7 12-7.7-7.5-7.7-12a7.7 7.7 0 1 1 15.4 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+      </button>
+      <button data-tool="linha" title="Desenhar linha" aria-label="Desenhar linha">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 16.5 5.5-7 4.2 3.4L19 7.5"/><circle cx="4" cy="18" r="1.8"/><circle cx="20" cy="6" r="1.8"/></svg>
+      </button>
+      <button data-tool="area" title="Desenhar área" aria-label="Desenhar área">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 12-4m2 2 1 10M5 11l2 7m2 1 9-1"/><circle cx="4" cy="9" r="1.7"/><circle cx="18" cy="5" r="1.7"/><circle cx="20" cy="18" r="1.7"/><circle cx="7" cy="19" r="1.7"/></svg>
+      </button>
+      <button data-tool="texto" title="Adicionar texto" aria-label="Adicionar texto">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h16v3M12 5v15m-3 0h6"/></svg>
+      </button>
+      <span class="divisor"></span>
+      <button data-tool="medir" title="Medir distância" aria-label="Medir distância">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 16 14-14 6 6L8 22Zm4.5-4.5 3 3m1-7 2 2m1.5-5.5 3 3"/></svg>
+      </button>
+    </div>
+    <svg class="bussola" viewBox="0 0 60 78" role="img" aria-label="Norte para cima">
+      <text x="30" y="12" text-anchor="middle">N</text>
+      <g transform="translate(30 46)">
+        <circle r="21" fill="var(--papel)" stroke="currentColor" stroke-width="1" fill-opacity=".7"/>
+        <path stroke="currentColor" stroke-width="1" d="M-14-14 14 14m0-28-28 28"/>
+        <path fill="var(--papel)" stroke="currentColor" stroke-width="1.2" d="M0-28 5-5l22 5L5 5 0 28-5 5-27 0l22-5Z"/>
+        <path fill="currentColor" d="M0-28 5-5 0 0Zm27 28L5 5 0 0ZM0 28-5 5 0 0Zm-27-28 22-5 5 5Z"/>
+        <circle r="2.2" fill="currentColor"/>
+      </g>
+    </svg>
+    <div class="zoom" role="group" aria-label="Ajustar o mapa">
+      <button id="mais" title="Aproximar" aria-label="Aproximar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+      </button>
+      <button id="menos" title="Afastar" aria-label="Afastar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg>
+      </button>
+      <button id="inicio" title="Voltar à visão inicial" aria-label="Voltar à visão inicial">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 11 10-8 10 8M5 9v11h5v-6h4v6h5V9"/></svg>
+      </button>
+    </div>
+    <section id="legenda" aria-label="Legenda do mapa">
+      <button id="legendar" aria-controls="itensLegenda" aria-expanded="true">
+        Legenda
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div id="itensLegenda"></div>
+    </section>
+    <div class="escala"><span id="distancia"></span><div id="regua"></div></div>
+    <output id="coords" aria-live="off"></output>
+    <div id="dica" hidden></div>
+    <div id="instrucao" hidden>
+      <span id="ajudaTool" role="status"></span>
+      <button id="concluir" class="primario">Concluir</button>
+      <button id="cancelar">Cancelar</button>
+    </div>
+  </main>
+  <aside id="detalhes" aria-label="Detalhes do item selecionado" hidden></aside>
+</div>
+<div id="aviso" role="status" hidden></div>
+<dialog id="dialogo" aria-labelledby="tituloModal">
+  <header>
+    <h2 id="tituloModal"></h2>
+    <button id="fechar" class="fechar" title="Fechar" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+    </button>
+  </header>
+  <div id="conteudo"></div>
+</dialog>

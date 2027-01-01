@@ -1,0 +1,8 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type":"Feature","properties":{"nome":"Início"},"geometry":{"type":"Point","coordinates":[-48.55,-15.9]}},
+    {"type":"Feature","properties":{"nome":"Percurso ilustrativo"},"geometry":{"type":"LineString","coordinates":[[-48.55,-15.9],[-48.05,-16.22],[-47.6,-16.3]]}},
+    {"type":"Feature","properties":{"nome":"Área de estudo"},"geometry":{"type":"Polygon","coordinates":[[[-47.6,-16.3],[-47.5,-16.85],[-46.9,-16.35],[-47.6,-16.3]]]}}
+  ]
+}

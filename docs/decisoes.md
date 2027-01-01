@@ -1,0 +1,14 @@
+# Decisões de execução
+
+- Os perfis em .claude/agents preservam os nomes e modelos de referência do pedido. O Codex distribui os papéis entre agentes disponíveis, com até dois auxiliares e o coordenador simultaneamente. Cada avaliação é feita em contexto separado de quem produziu a entrega.
+- Usar o Git local sem publicar e assinar os commits do projeto como Geo Atlas com endereço local. Preservar a configuração pessoal do computador.
+- O material de origem baixado fica no cache dados/bruto, fora do Git. Registrar scripts e resultados reproduzíveis.
+- Para os testes, usar o Edge instalado e o pacote portátil win64 do Chrome for Testing do Google na pasta .vendor, sem instalação no sistema. O tamanho e o identificador do ZIP coincidiram com os metadados do armazenamento oficial. No protótipo, o Chrome 159.0.8154.112 reportou navigator.onLine falso e 27 UFs.
+- Usar os limites de baixa resolução do IBGE para conseguir um HTML portátil. Preservar as coordenadas reais das sedes, mesmo quando a generalização da costa, limites ou ilhas cria divergências. Informar os casos no relatório.
+- Usar os eixos principais do SNV 202607A do DNIT. Diferenciar em mapa e legenda os segmentos planejados e as travessias. Quilômetros de cadastro não são uma estimativa de percurso de carro. Não oferecer rotas.
+- Preferir a BHO da ANA pelo nome dos rios e a separação de seus trechos. Identificar a edição antiga no programa. Para os vizinhos, usar a base mundial do Natural Earth em domínio público.
+- Nome da interface, Geo Atlas. O título da janela inclui “Mapa Interativo do Brasil”. Usar as cinco regiões para orientar a leitura e evitar ligar as 5.570 malhas municipais e a rede rodoviária completa na primeira abertura. Continuam disponíveis nos controles de camadas.
+- A ligação entre módulos consta do [contrato de integração](integracao.md). O coordenador mantém os arquivos de ligação e de montagem. O motor, o editor e o desenho da interface são distribuídos entre os papéis de implementação. As avaliações independentes são feitas sem editar a entrega.
+- A bateria de navegador é executada em série, por causa da pressão de memória neste computador. O valor opcional de GEO_CHROME aponta para outra cópia do mesmo executável portátil, conferida pelo hash. Se a variável estiver vazia, vale a cópia em .vendor/chrome-win64/chrome.exe.
+- A legenda lista primeiro os destaques com cor individual. Se houver mais de trinta, resume os demais por quantidade para limitar o tamanho do rodapé da imagem. As faixas da planilha são listadas à parte.
+- Dados externos de demonstração ficam em exemplos. Os valores são fictícios. A classificação por valor agrupa os valores distintos em até cinco faixas. Uma nova planilha de áreas substitui a classificação anterior. As cores manuais dos itens ficam guardadas para a remoção da escala.
